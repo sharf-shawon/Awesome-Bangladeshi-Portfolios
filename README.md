@@ -846,7 +846,6 @@
 - [imrostom](https://github.com/imrostom/imrostom) - Stars 0 / Forks 0.
 - [imrul18](https://github.com/imrul18/imrul18) - Stars 0 / Forks 0.
 - [imrulkayesshuvo](https://github.com/imrulkayesshuvo/imrulkayesshuvo) - Stars 0 / Forks 0.
-- [imsabbir-dev](https://github.com/imsabbir-dev/imsabbir-dev) - Stars 0 / Forks 1.
 - [imsisojib](https://github.com/imsisojib/imsisojib) - Stars 0 / Forks 0.
 - [Imtiaj-Sajin](https://github.com/Imtiaj-Sajin/Imtiaj-Sajin) - Stars 0 / Forks 0.
 - [imtiazaminsajid](https://github.com/imtiazaminsajid/imtiazaminsajid) - Stars 0 / Forks 0.
@@ -1868,6 +1867,7 @@
 - [sabbirahmedfahim](https://github.com/sabbirahmedfahim/sabbirahmedfahim) - Stars 0 / Forks 1.
 - [sabbircoder07](https://github.com/sabbircoder07/sabbircoder07) - Stars 1 / Forks 0.
 - [SabbirHosen](https://github.com/SabbirHosen/SabbirHosen) - Stars 0 / Forks 0.
+- [sabbirquest](https://github.com/sabbirquest/sabbirquest) - Stars 0 / Forks 1.
 - [sabbirshawon](https://github.com/sabbirshawon/sabbirshawon) - Stars 6 / Forks 2.
 - [Sabir001](https://github.com/Sabir001/sabir001) - Stars 0 / Forks 1.
 - [Sabira-R](https://github.com/Sabira-R/Sabira-R) - Stars 0 / Forks 0.
@@ -2102,7 +2102,7 @@
 - [Shariar-Rafi](https://github.com/Shariar-Rafi/Shariar-Rafi) - Stars 0 / Forks 0.
 - [ShariarShuvo1](https://github.com/ShariarShuvo1/ShariarShuvo1) - Stars 1 / Forks 0.
 - [SharifClick](https://github.com/SharifClick/SharifClick) - Stars 2 / Forks 0.
-- [sharifmrahat](https://github.com/sharifmrahat/sharifmrahat) - Stars 0 / Forks 1.
+- [shariffcc](https://github.com/shariffcc/shariffcc) - Stars 0 / Forks 1.
 - [sharifrayhan](https://github.com/sharifrayhan/sharifrayhan) - Stars 0 / Forks 0.
 - [Sharifrony725](https://github.com/Sharifrony725/Sharifrony725) - Stars 1 / Forks 0.
 - [sharifulNext](https://github.com/sharifulNext/sharifulNext) - Stars 0 / Forks 0.
