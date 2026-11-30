@@ -973,7 +973,7 @@
 - [KamruzzamanAsif](https://github.com/KamruzzamanAsif/KamruzzamanAsif) - Stars 0 / Forks 0.
 - [kaneki666](https://github.com/kaneki666/kaneki666) - Stars 0 / Forks 0.
 - [Karnis052](https://github.com/Karnis052/Karnis052) - Stars 0 / Forks 0.
-- [KasRoudra](https://github.com/KasRoudra/KasRoudra) - Stars 349 / Forks 22.
+- [KasRoudra](https://github.com/KasRoudra/KasRoudra) - Stars 350 / Forks 22.
 - [kausarpial](https://github.com/kausarpial/kausarpial) - Stars 0 / Forks 0.
 - [kausaruddinahmedofficial](https://github.com/kausaruddinahmedofficial/kausaruddinahmedofficial) - Stars 0 / Forks 0.
 - [kawchar85](https://github.com/kawchar85/kawchar85) - Stars 0 / Forks 0.
@@ -1515,7 +1515,7 @@
 - [nazmul11011](https://github.com/nazmul11011/nazmul11011) - Stars 0 / Forks 0.
 - [NazmulAlamShawon](https://github.com/NazmulAlamShawon/NazmulAlamShawon) - Stars 0 / Forks 0.
 - [NazmulhaqueD](https://github.com/NazmulhaqueD/NazmulhaqueD) - Stars 0 / Forks 0.
-- [nazmulnahid-git](https://github.com/nazmulnahid-git/nazmulnahid-git) - Stars 0 / Forks 0.
+- [nazmulnahid-git](https://github.com/nazmulnahid-git/nazmulnahid-git) - Stars 1 / Forks 0.
 - [nazmulwanted](https://github.com/nazmulwanted/nazmulwanted) - Stars 0 / Forks 0.
 - [nazmulweb](https://github.com/nazmulweb/nazmulweb) - Stars 1 / Forks 0.
 - [NazmusSayad](https://github.com/NazmusSayad/NazmusSayad) - Stars 38 / Forks 13.
@@ -1548,6 +1548,7 @@
 - [nishatnova](https://github.com/nishatnova/nishatnova) - Stars 0 / Forks 0.
 - [Nivrita44](https://github.com/Nivrita44/Nivrita44) - Stars 0 / Forks 0.
 - [njmsaikat](https://github.com/njmsaikat/njmsaikat) - Stars 0 / Forks 0.
+- [no-321](https://github.com/no-321/ryancantrell321) - Stars 0 / Forks 0.
 - [Noblesse013](https://github.com/Noblesse013/Noblesse013) - Stars 2 / Forks 0.
 - [nodeNINJAr](https://github.com/nodeNINJAr/nodeNINJAr) - Stars 0 / Forks 0.
 - [nomangazi](https://github.com/nomangazi/nomangazi) - Stars 0 / Forks 0.
@@ -1849,7 +1850,6 @@
 - [rusulazomsumon](https://github.com/rusulazomsumon/rusulazomsumon) - Stars 0 / Forks 0.
 - [Ruubia](https://github.com/Ruubia/Ruubia) - Stars 2 / Forks 0.
 - [Ruzana-khan](https://github.com/Ruzana-khan/Ruzana-khan) - Stars 0 / Forks 0.
-- [ryancantrell321](https://github.com/ryancantrell321/ryancantrell321) - Stars 0 / Forks 0.
 - [ryihan](https://github.com/ryihan/ryihan) - Stars 26 / Forks 34.
 - [rzrabbi](https://github.com/rzrabbi/rzrabbi) - Stars 4 / Forks 0.
 - [s4kibs4mi](https://github.com/s4kibs4mi/s4kibs4mi) - Stars 2 / Forks 0.
@@ -1978,6 +1978,7 @@
 - [samiul-sheikh](https://github.com/samiul-sheikh/samiul-sheikh) - Stars 0 / Forks 0.
 - [samiulislamsharan](https://github.com/samiulislamsharan/samiulislamsharan) - Stars 0 / Forks 0.
 - [samiulshakil](https://github.com/samiulshakil/samiulshakil) - Stars 0 / Forks 0.
+- [SamiulSourav](https://github.com/SamiulSourav/SamiulSourav) - Stars 0 / Forks 0.
 - [samiunblack](https://github.com/samiunblack/samiunblack) - Stars 0 / Forks 0.
 - [samrat9x](https://github.com/samrat9x/samrat9x) - Stars 0 / Forks 1.
 - [samratpro](https://github.com/samratpro/samratpro) - Stars 0 / Forks 1.
