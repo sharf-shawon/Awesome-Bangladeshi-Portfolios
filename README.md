@@ -67,6 +67,7 @@
 - [abedinforhan](https://github.com/abedinforhan/abedinforhan) - Stars 0 / Forks 0.
 - [AbedinJoynal](https://github.com/AbedinJoynal/AbedinJoynal) - Stars 0 / Forks 0.
 - [AbhijitSarker](https://github.com/AbhijitSarker/AbhijitSarker) - Stars 0 / Forks 0.
+- [abid112](https://github.com/abid112/abid112) - Stars 0 / Forks 0.
 - [abidh8820](https://github.com/abidh8820/abidh8820) - Stars 0 / Forks 0.
 - [abidhasannir](https://github.com/abidhasannir/abidhasannir) - Stars 0 / Forks 0.
 - [abidkhan484](https://github.com/abidkhan484/abidkhan484) - Stars 0 / Forks 0.
@@ -214,6 +215,7 @@
 - [Aniruddha120](https://github.com/Aniruddha120/Aniruddha120) - Stars 0 / Forks 0.
 - [aniruddha81](https://github.com/aniruddha81/aniruddha81) - Stars 0 / Forks 0.
 - [anisAronno](https://github.com/anisAronno/anisAronno) - Stars 0 / Forks 0.
+- [anisfagun](https://github.com/anisfagun/anisfagun) - Stars 0 / Forks 0.
 - [AnisIslam](https://github.com/AnisIslam/AnisIslam) - Stars 0 / Forks 0.
 - [aniskhan001](https://github.com/aniskhan001/aniskhan001) - Stars 0 / Forks 0.
 - [anisur2805](https://github.com/anisur2805/anisur2805) - Stars 0 / Forks 0.
@@ -777,7 +779,7 @@
 - [hrithikD9](https://github.com/hrithikD9/hrithikD9) - Stars 0 / Forks 0.
 - [hrittwik](https://github.com/hrittwik/hrittwik) - Stars 0 / Forks 0.
 - [Hrkjawad](https://github.com/Hrkjawad/Hrkjawad) - Stars 0 / Forks 0.
-- [htr-tech](https://github.com/htr-tech/htr-tech) - Stars 217 / Forks 32.
+- [htr-tech](https://github.com/htr-tech/htr-tech) - Stars 216 / Forks 32.
 - [HumaionKobir1](https://github.com/HumaionKobir1/HumaionKobir1) - Stars 1 / Forks 0.
 - [humam-hossain](https://github.com/humam-hossain/humam-hossain) - Stars 0 / Forks 0.
 - [Humayra-Akter](https://github.com/Humayra-Akter/Humayra-Akter) - Stars 0 / Forks 0.
@@ -2212,6 +2214,7 @@
 - [smfabrar](https://github.com/smfabrar/syedfahimabrar.github.io) - Stars 0 / Forks 0.
 - [smhimran](https://github.com/smhimran/smhimran) - Stars 0 / Forks 0.
 - [smile995](https://github.com/smile995/smile995) - Stars 0 / Forks 0.
+- [smjuber](https://github.com/smjuber/smjuber) - Stars 1 / Forks 0.
 - [smmizan](https://github.com/smmizan/smmizan) - Stars 0 / Forks 0.
 - [smRid](https://github.com/smRid/smRid) - Stars 0 / Forks 0.
 - [SNNafi](https://github.com/SNNafi/snnafi) - Stars 0 / Forks 0.
