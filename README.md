@@ -1199,7 +1199,7 @@
 - [mdmehedihasan](https://github.com/mdmehedihasan/mdmehedihasan) - Stars 0 / Forks 1.
 - [mdmidulhosen](https://github.com/mdmidulhosen/mdmidulhosen) - Stars 0 / Forks 0.
 - [mdminhazulhaque](https://github.com/mdminhazulhaque/mdminhazulhaque) - Stars 0 / Forks 0.
-- [mdn522](https://github.com/mdn522/mdn522) - Stars 1 / Forks 1.
+- [mdn522](https://github.com/mdn522/mdn522) - Stars 1 / Forks 0.
 - [mdnahid20](https://github.com/mdnahid20/mdnahid20) - Stars 0 / Forks 0.
 - [mdnrkn](https://github.com/mdnrkn/mdnrkn.github.io) - Stars 0 / Forks 0.
 - [mdpabel](https://github.com/mdpabel/mdpabel) - Stars 1 / Forks 0.
