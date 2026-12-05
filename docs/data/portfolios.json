@@ -4521,12 +4521,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/38912435?v=4",
     "profile_url": "https://github.com/anisAronno",
     "website_url": "https://anichur.com",
-    "top_language": "PHP",
+    "top_language": "Vue",
     "all_languages": [
-      "PHP",
-      "Blade",
       "Vue",
+      "Blade",
       "HTML",
+      "PHP",
       "JavaScript"
     ],
     "topics": [
@@ -5494,14 +5494,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/38876495?u=39b22eb8cce16f087b18beff7e86c385fdde98e9&v=4",
     "profile_url": "https://github.com/arctronic",
     "website_url": "tronics.dev",
-    "top_language": "JavaScript",
+    "top_language": "TypeScript",
     "all_languages": [
-      "JavaScript",
-      "Python",
-      "C",
+      "TypeScript",
       "Dart",
       "C++",
-      "TypeScript"
+      "Python",
+      "C",
+      "JavaScript"
     ],
     "topics": [
       "cpp",
@@ -6201,12 +6201,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/53598781?u=c76b2be73e00e1a86f2ce094485a7074b1808f31&v=4",
     "profile_url": "https://github.com/ArnobKumarSaha",
     "website_url": null,
-    "top_language": "C++",
+    "top_language": "Go",
     "all_languages": [
-      "C++",
+      "Go",
       "Shell",
-      "JavaScript",
-      "Go"
+      "C++",
+      "JavaScript"
     ],
     "topics": [],
     "total_stars": 16
@@ -7267,12 +7267,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/2099592?u=84b17e52e499cb2b91edfcb4a835f1d07f2beb83&v=4",
     "profile_url": "https://github.com/Asif2BD",
     "website_url": "https://ar.bd",
-    "top_language": "Python",
+    "top_language": "PHP",
     "all_languages": [
-      "Python",
       "PHP",
-      "JavaScript",
-      "Dockerfile"
+      "Dockerfile",
+      "Python",
+      "JavaScript"
     ],
     "topics": [],
     "total_stars": 426
@@ -8741,12 +8741,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/65137116?u=f326b3d24a4dadc1235d2fb3b41cfb0d7b7af87c&v=4",
     "profile_url": "https://github.com/beyourahi",
     "website_url": "beyourahi.com",
-    "top_language": "Shell",
+    "top_language": "TypeScript",
     "all_languages": [
-      "Shell",
       "TypeScript",
-      "Svelte",
       "HTML",
+      "Svelte",
+      "Shell",
       "JavaScript"
     ],
     "topics": [
@@ -11860,11 +11860,11 @@
     "avatar": "https://avatars.githubusercontent.com/u/27825160?u=89638bbc5427bbb9e60735f396be1c5b0d896cc4&v=4",
     "profile_url": "https://github.com/Ekram70",
     "website_url": "https://ekram.is-a.dev/",
-    "top_language": "Python",
+    "top_language": "TypeScript",
     "all_languages": [
+      "TypeScript",
       "Python",
-      "JavaScript",
-      "TypeScript"
+      "JavaScript"
     ],
     "topics": [],
     "total_stars": 7
@@ -12057,13 +12057,13 @@
     "forks": 0,
     "repoUrl": "https://github.com/Emam-Bokhari/Emam-Bokhari",
     "websiteUrl": null,
-    "avatar": "https://avatars.githubusercontent.com/u/134803050?u=9c75193698192c08be895e2de06d03bbad23daf9&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/134803050?u=a4035b799212b072d863c80013bdf709d9ea84f1&v=4",
     "profile_url": "https://github.com/Emam-Bokhari",
     "website_url": "https://moshfiqurrahman.vercel.app",
-    "top_language": "Python",
+    "top_language": "TypeScript",
     "all_languages": [
-      "Python",
-      "TypeScript"
+      "TypeScript",
+      "Python"
     ],
     "topics": [
       "express-js",
@@ -14015,12 +14015,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/26044286?u=bfaeb1618c5b67ec47e6f745fab5a47cdcc78340&v=4",
     "profile_url": "https://github.com/fazleyrabby",
     "website_url": "https://fazleyrabbi.xyz",
-    "top_language": "PHP",
+    "top_language": "Astro",
     "all_languages": [
-      "PHP",
       "Astro",
-      "JavaScript",
-      "Blade"
+      "PHP",
+      "Blade",
+      "JavaScript"
     ],
     "topics": [
       "laravel",
@@ -20191,15 +20191,15 @@
     "avatar": "https://avatars.githubusercontent.com/u/18072164?u=a7353c8762b49364e24b006a32fbbb8ecd5a828b&v=4",
     "profile_url": "https://github.com/jamilxt",
     "website_url": "https://jamilxt.com",
-    "top_language": "Java",
+    "top_language": "CSS",
     "all_languages": [
-      "Java",
-      "JavaScript",
       "CSS",
-      "Swift"
+      "Java",
+      "Swift",
+      "JavaScript"
     ],
     "topics": [],
-    "total_stars": 202
+    "total_stars": 203
   },
   {
     "username": "Jaminur-Rashid",
@@ -22626,8 +22626,8 @@
     "top_language": "Dart",
     "all_languages": [
       "Dart",
-      "C++",
       "Kotlin",
+      "C++",
       "Rust"
     ],
     "topics": [
@@ -22637,7 +22637,7 @@
       "music",
       "flutter"
     ],
-    "total_stars": 51889
+    "total_stars": 52127
   },
   {
     "username": "kuasha420",
@@ -24518,12 +24518,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/15651792?u=269fef1d7d06a72285b041c15fa1e5db13a595a5&v=4",
     "profile_url": "https://github.com/manjurulhoque",
     "website_url": "https://www.linkedin.com/in/manjurul-hoque-rumi/",
-    "top_language": "PHP",
+    "top_language": "Jinja",
     "all_languages": [
+      "Jinja",
       "PHP",
       "Go",
-      "Python",
-      "Jinja"
+      "Python"
     ],
     "topics": [
       "django",
@@ -24532,7 +24532,7 @@
       "django-job-portal",
       "hacktoberfest"
     ],
-    "total_stars": 1939
+    "total_stars": 1936
   },
   {
     "username": "mariaaktermukti",
@@ -26236,12 +26236,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/58442165?u=d96973f6570c7d2f53750501ee2638f1740de1b8&v=4",
     "profile_url": "https://github.com/MdHRShohel",
     "website_url": "https://shohel.bro.bd",
-    "top_language": "C++",
+    "top_language": "HTML",
     "all_languages": [
-      "C++",
       "HTML",
-      "JavaScript",
-      "C#"
+      "C#",
+      "C++",
+      "JavaScript"
     ],
     "topics": [
       "hacktoberfest",
@@ -27284,15 +27284,15 @@
     "avatar": "https://avatars.githubusercontent.com/u/831997?u=4a232474a594b6ab4b163d20b30a59a07e68a83f&v=4",
     "profile_url": "https://github.com/me-shaon",
     "website_url": "https://ahmedshamim.com",
-    "top_language": "PHP",
+    "top_language": "TypeScript",
     "all_languages": [
-      "PHP",
-      "Python",
+      "TypeScript",
       "JavaScript",
-      "TypeScript"
+      "PHP",
+      "Python"
     ],
     "topics": [],
-    "total_stars": 8512
+    "total_stars": 8521
   },
   {
     "username": "Mehadi-Hasan-Shanto",
@@ -30863,10 +30863,10 @@
     "avatar": "https://avatars.githubusercontent.com/u/27774290?u=8418a1b8af679e0deb23d21e46f537f7caca5bfd&v=4",
     "profile_url": "https://github.com/MS-Jahan",
     "website_url": "sabit.dev",
-    "top_language": "Python",
+    "top_language": "HTML",
     "all_languages": [
-      "Python",
-      "HTML"
+      "HTML",
+      "Python"
     ],
     "topics": [],
     "total_stars": 56
@@ -34129,10 +34129,10 @@
     "top_language": "TypeScript",
     "all_languages": [
       "TypeScript",
-      "JavaScript",
-      "PHP",
+      "Roff",
       "Python",
-      "Roff"
+      "PHP",
+      "JavaScript"
     ],
     "topics": [
       "agent-discovery",
@@ -36578,8 +36578,8 @@
     "top_language": "CSS",
     "all_languages": [
       "CSS",
-      "JavaScript",
-      "Python"
+      "Python",
+      "JavaScript"
     ],
     "topics": [
       "elearning-application",
@@ -39364,15 +39364,15 @@
     "avatar": "https://avatars.githubusercontent.com/u/9632756?u=2f929f217a4d415c0d0b12881fc6515605c09809&v=4",
     "profile_url": "https://github.com/rescenic",
     "website_url": "https://sundadigi.com",
-    "top_language": "Go",
+    "top_language": "PowerShell",
     "all_languages": [
-      "Go",
-      "VBScript",
-      "Dart",
-      "Batchfile",
-      "JavaScript",
       "PowerShell",
-      "CSS"
+      "CSS",
+      "Go",
+      "Batchfile",
+      "Dart",
+      "VBScript",
+      "JavaScript"
     ],
     "topics": [
       "linux",
@@ -53305,14 +53305,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/33233680?u=7122f756c2bcd77c0c45f73366d83cb98c54d120&v=4",
     "profile_url": "https://github.com/TariqulislamTuhin",
     "website_url": "https://tariqul-islam-tuhin.vercel.app",
-    "top_language": "TypeScript",
+    "top_language": "CSS",
     "all_languages": [
+      "CSS",
+      "Blade",
       "TypeScript",
       "PHP",
-      "Blade",
-      "JavaScript",
-      "CSS",
-      "C#"
+      "C#",
+      "JavaScript"
     ],
     "topics": [],
     "total_stars": 1
@@ -54331,10 +54331,10 @@
     "top_language": "Go",
     "all_languages": [
       "Go",
-      "JavaScript",
       "CSS",
+      "Python",
       "Shell",
-      "Python"
+      "JavaScript"
     ],
     "topics": [
       "icons",
@@ -54343,7 +54343,7 @@
       "font",
       "css"
     ],
-    "total_stars": 1994
+    "total_stars": 1993
   },
   {
     "username": "theshakilahmed",
@@ -54807,12 +54807,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/10533912?u=edc35b1d510c1c7ed2dd0c5994692811ee967def&v=4",
     "profile_url": "https://github.com/TriptoAfsin",
     "website_url": "https://triptex.me/",
-    "top_language": "Rust",
+    "top_language": "TypeScript",
     "all_languages": [
-      "Rust",
-      "JavaScript",
       "TypeScript",
-      "Python"
+      "Rust",
+      "Python",
+      "JavaScript"
     ],
     "topics": [
       "bluetooth",
@@ -54821,7 +54821,7 @@
       "device-manager",
       "diagnostics"
     ],
-    "total_stars": 144
+    "total_stars": 156
   },
   {
     "username": "Tufahel",
@@ -55494,11 +55494,11 @@
     "avatar": "https://avatars.githubusercontent.com/u/63045920?u=a05ff279f851449a8f3bcb65f5eb502e36b469f6&v=4",
     "profile_url": "https://github.com/wasi-master",
     "website_url": "https://wasi-master.github.io",
-    "top_language": "Python",
+    "top_language": "CSS",
     "all_languages": [
-      "Python",
       "CSS",
-      "Kotlin"
+      "Kotlin",
+      "Python"
     ],
     "topics": [
       "paywall-blocker",
@@ -55507,7 +55507,7 @@
       "python",
       "python3"
     ],
-    "total_stars": 6381
+    "total_stars": 6486
   },
   {
     "username": "wasi0013",
