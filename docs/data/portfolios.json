@@ -5494,14 +5494,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/38876495?u=39b22eb8cce16f087b18beff7e86c385fdde98e9&v=4",
     "profile_url": "https://github.com/arctronic",
     "website_url": "tronics.dev",
-    "top_language": "TypeScript",
+    "top_language": "C++",
     "all_languages": [
-      "TypeScript",
-      "Dart",
       "C++",
+      "JavaScript",
       "Python",
       "C",
-      "JavaScript"
+      "TypeScript",
+      "Dart"
     ],
     "topics": [
       "cpp",
@@ -6200,12 +6200,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/53598781?u=c76b2be73e00e1a86f2ce094485a7074b1808f31&v=4",
     "profile_url": "https://github.com/ArnobKumarSaha",
     "website_url": null,
-    "top_language": "Go",
+    "top_language": "Shell",
     "all_languages": [
-      "Go",
       "Shell",
-      "C++",
-      "JavaScript"
+      "Go",
+      "JavaScript",
+      "C++"
     ],
     "topics": [],
     "total_stars": 16
@@ -7267,12 +7267,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/2099592?u=84b17e52e499cb2b91edfcb4a835f1d07f2beb83&v=4",
     "profile_url": "https://github.com/Asif2BD",
     "website_url": "https://ar.bd",
-    "top_language": "PHP",
+    "top_language": "JavaScript",
     "all_languages": [
-      "PHP",
+      "JavaScript",
       "Dockerfile",
       "Python",
-      "JavaScript"
+      "PHP"
     ],
     "topics": [],
     "total_stars": 426
@@ -10209,6 +10209,27 @@
     "total_stars": 21
   },
   {
+    "username": "csesumonpro",
+    "repoName": "csesumonpro",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "repoUrl": "https://github.com/csesumonpro/csesumonpro",
+    "websiteUrl": null,
+    "avatar": "https://avatars.githubusercontent.com/u/29582239?u=6f33aa20691b8cc7d42fcceb5a203483ebe99bf8&v=4",
+    "profile_url": "https://github.com/csesumonpro",
+    "website_url": "https://www.youtube.com/@cleancodewithsumon",
+    "top_language": "Vue",
+    "all_languages": [
+      "Vue",
+      "PHP",
+      "HTML",
+      "JavaScript"
+    ],
+    "topics": [],
+    "total_stars": 91
+  },
+  {
     "username": "cyantarek",
     "repoName": "cyantarek.github.io",
     "description": null,
@@ -11860,11 +11881,11 @@
     "avatar": "https://avatars.githubusercontent.com/u/27825160?u=89638bbc5427bbb9e60735f396be1c5b0d896cc4&v=4",
     "profile_url": "https://github.com/Ekram70",
     "website_url": "https://ekram.is-a.dev/",
-    "top_language": "TypeScript",
+    "top_language": "JavaScript",
     "all_languages": [
-      "TypeScript",
+      "JavaScript",
       "Python",
-      "JavaScript"
+      "TypeScript"
     ],
     "topics": [],
     "total_stars": 7
@@ -12060,10 +12081,10 @@
     "avatar": "https://avatars.githubusercontent.com/u/134803050?u=a4035b799212b072d863c80013bdf709d9ea84f1&v=4",
     "profile_url": "https://github.com/Emam-Bokhari",
     "website_url": "https://moshfiqurrahman.vercel.app",
-    "top_language": "TypeScript",
+    "top_language": "Python",
     "all_languages": [
-      "TypeScript",
-      "Python"
+      "Python",
+      "TypeScript"
     ],
     "topics": [
       "express-js",
@@ -14014,12 +14035,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/26044286?u=bfaeb1618c5b67ec47e6f745fab5a47cdcc78340&v=4",
     "profile_url": "https://github.com/fazleyrabby",
     "website_url": "https://fazleyrabbi.xyz",
-    "top_language": "Astro",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Astro",
-      "PHP",
+      "JavaScript",
       "Blade",
-      "JavaScript"
+      "PHP",
+      "Astro"
     ],
     "topics": [
       "laravel",
@@ -17244,7 +17265,7 @@
     "username": "htr-tech",
     "repoName": "htr-tech",
     "description": "Github Profile",
-    "stars": 216,
+    "stars": 217,
     "forks": 32,
     "repoUrl": "https://github.com/htr-tech/htr-tech",
     "websiteUrl": null,
@@ -18399,10 +18420,10 @@
     "avatar": "https://avatars.githubusercontent.com/u/44812376?u=427d7758ab6b80d6a562544953980c4434c62a6c&v=4",
     "profile_url": "https://github.com/imhayatunnabi",
     "website_url": "https://imhayatunnabi.vercel.app/",
-    "top_language": "HTML",
+    "top_language": "JavaScript",
     "all_languages": [
-      "HTML",
       "JavaScript",
+      "HTML",
       "PHP",
       "CSS"
     ],
@@ -22619,12 +22640,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/61944859?u=6f88948d6a9ec474bf9bf358f23975052e6d5514&v=4",
     "profile_url": "https://github.com/KRTirtho",
     "website_url": "krtirtho.dev",
-    "top_language": "Dart",
+    "top_language": "C++",
     "all_languages": [
-      "Dart",
-      "Kotlin",
       "C++",
-      "Rust"
+      "Kotlin",
+      "Rust",
+      "Dart"
     ],
     "topics": [
       "youtube",
@@ -22633,7 +22654,7 @@
       "music",
       "flutter"
     ],
-    "total_stars": 52127
+    "total_stars": 52153
   },
   {
     "username": "kuasha420",
@@ -24515,12 +24536,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/15651792?u=269fef1d7d06a72285b041c15fa1e5db13a595a5&v=4",
     "profile_url": "https://github.com/manjurulhoque",
     "website_url": "https://www.linkedin.com/in/manjurul-hoque-rumi/",
-    "top_language": "Jinja",
+    "top_language": "Python",
     "all_languages": [
-      "Jinja",
-      "PHP",
+      "Python",
       "Go",
-      "Python"
+      "PHP",
+      "Jinja"
     ],
     "topics": [
       "django",
@@ -24529,7 +24550,7 @@
       "django-job-portal",
       "hacktoberfest"
     ],
-    "total_stars": 1936
+    "total_stars": 1935
   },
   {
     "username": "mariaaktermukti",
@@ -26236,9 +26257,9 @@
     "top_language": "HTML",
     "all_languages": [
       "HTML",
-      "C#",
+      "JavaScript",
       "C++",
-      "JavaScript"
+      "C#"
     ],
     "topics": [
       "hacktoberfest",
@@ -27281,15 +27302,15 @@
     "avatar": "https://avatars.githubusercontent.com/u/831997?u=4a232474a594b6ab4b163d20b30a59a07e68a83f&v=4",
     "profile_url": "https://github.com/me-shaon",
     "website_url": "https://ahmedshamim.com",
-    "top_language": "TypeScript",
+    "top_language": "Python",
     "all_languages": [
-      "TypeScript",
+      "Python",
       "JavaScript",
       "PHP",
-      "Python"
+      "TypeScript"
     ],
     "topics": [],
-    "total_stars": 8521
+    "total_stars": 8522
   },
   {
     "username": "Mehadi-Hasan-Shanto",
@@ -30860,10 +30881,10 @@
     "avatar": "https://avatars.githubusercontent.com/u/27774290?u=8418a1b8af679e0deb23d21e46f537f7caca5bfd&v=4",
     "profile_url": "https://github.com/MS-Jahan",
     "website_url": "sabit.dev",
-    "top_language": "HTML",
+    "top_language": "Python",
     "all_languages": [
-      "HTML",
-      "Python"
+      "Python",
+      "HTML"
     ],
     "topics": [],
     "total_stars": 56
@@ -33056,6 +33077,33 @@
     "total_stars": 4
   },
   {
+    "username": "nainaiurk",
+    "repoName": "nainaiurk",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "repoUrl": "https://github.com/nainaiurk/nainaiurk",
+    "websiteUrl": null,
+    "avatar": "https://avatars.githubusercontent.com/u/99548237?u=fc73a3592faed966109113ff6a48979be0915694&v=4",
+    "profile_url": "https://github.com/nainaiurk",
+    "website_url": "www.nainaiurk.me",
+    "top_language": "C",
+    "all_languages": [
+      "C",
+      "HTML",
+      "JavaScript",
+      "C++"
+    ],
+    "topics": [
+      "edge-ai",
+      "edgeimpulse",
+      "embedded",
+      "embedded-systems",
+      "esp32"
+    ],
+    "total_stars": 8
+  },
+  {
     "username": "NajibHossain49",
     "repoName": "NajibHossain49",
     "description": "Explore my journey as a Software Engineer through impactful projects. I craft efficient, user-friendly apps from front-end to back-end.",
@@ -34122,13 +34170,13 @@
     "avatar": "https://avatars.githubusercontent.com/u/36070006?u=1c0388c06a0277edd455afc91694985bf7518565&v=4",
     "profile_url": "https://github.com/NHTanvir",
     "website_url": "https://naymul.com",
-    "top_language": "TypeScript",
+    "top_language": "JavaScript",
     "all_languages": [
-      "TypeScript",
-      "Roff",
+      "JavaScript",
       "Python",
+      "TypeScript",
       "PHP",
-      "JavaScript"
+      "Roff"
     ],
     "topics": [
       "agent-discovery",
@@ -36242,11 +36290,11 @@
   },
   {
     "username": "prassamin",
-    "repoName": "prasfolio",
-    "description": "Welcome to my portfolio website! Here, you'll find a showcase of my projects, skills, and experience.",
-    "stars": 1,
+    "repoName": "prassamin",
+    "description": null,
+    "stars": 0,
     "forks": 0,
-    "repoUrl": "https://github.com/prassamin/prasfolio",
+    "repoUrl": "https://github.com/prassamin/prassamin",
     "websiteUrl": null,
     "avatar": "https://avatars.githubusercontent.com/u/103464543?u=534b178f3fffc6cf7ab67bc8aad09f1275251f85&v=4",
     "profile_url": "https://github.com/prassamin",
@@ -36571,11 +36619,11 @@
     "avatar": "https://avatars.githubusercontent.com/u/44565867?u=544c5a2c64c23b3bb7038bac5ffc11539e8ba609&v=4",
     "profile_url": "https://github.com/pronob1010",
     "website_url": "pronob.me",
-    "top_language": "CSS",
+    "top_language": "JavaScript",
     "all_languages": [
-      "CSS",
+      "JavaScript",
       "Python",
-      "JavaScript"
+      "CSS"
     ],
     "topics": [
       "elearning-application",
@@ -39039,7 +39087,7 @@
     "username": "razikuljoni",
     "repoName": "razikuljoni",
     "description": "Personal portfolio, blog and GitHub profile of MD Razikul Islam Joni — Astro 7, React, Tailwind and Turso + Drizzle, with an admin dashboard, live contribution stats and RSS. Live at razikuljoni.xyz.",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "repoUrl": "https://github.com/razikuljoni/razikuljoni",
     "websiteUrl": null,
@@ -39360,15 +39408,15 @@
     "avatar": "https://avatars.githubusercontent.com/u/9632756?u=2f929f217a4d415c0d0b12881fc6515605c09809&v=4",
     "profile_url": "https://github.com/rescenic",
     "website_url": "https://sundadigi.com",
-    "top_language": "PowerShell",
+    "top_language": "JavaScript",
     "all_languages": [
-      "PowerShell",
-      "CSS",
-      "Go",
-      "Batchfile",
-      "Dart",
+      "JavaScript",
       "VBScript",
-      "JavaScript"
+      "Batchfile",
+      "CSS",
+      "PowerShell",
+      "Dart",
+      "Go"
     ],
     "topics": [
       "linux",
@@ -53279,14 +53327,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/33233680?u=7122f756c2bcd77c0c45f73366d83cb98c54d120&v=4",
     "profile_url": "https://github.com/TariqulislamTuhin",
     "website_url": "https://tariqul-islam-tuhin.vercel.app",
-    "top_language": "CSS",
+    "top_language": "JavaScript",
     "all_languages": [
-      "CSS",
-      "Blade",
-      "TypeScript",
-      "PHP",
+      "JavaScript",
       "C#",
-      "JavaScript"
+      "CSS",
+      "TypeScript",
+      "Blade",
+      "PHP"
     ],
     "topics": [],
     "total_stars": 1
@@ -54302,13 +54350,13 @@
     "avatar": "https://avatars.githubusercontent.com/u/5576949?u=bd0a411a86e0f4ce4ed9afa25c6b1338431dd2bf&v=4",
     "profile_url": "https://github.com/thesabbir",
     "website_url": null,
-    "top_language": "Go",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Go",
-      "CSS",
+      "JavaScript",
       "Python",
+      "CSS",
       "Shell",
-      "JavaScript"
+      "Go"
     ],
     "topics": [
       "icons",
@@ -55468,11 +55516,11 @@
     "avatar": "https://avatars.githubusercontent.com/u/63045920?u=a05ff279f851449a8f3bcb65f5eb502e36b469f6&v=4",
     "profile_url": "https://github.com/wasi-master",
     "website_url": "https://wasi-master.github.io",
-    "top_language": "CSS",
+    "top_language": "Python",
     "all_languages": [
-      "CSS",
+      "Python",
       "Kotlin",
-      "Python"
+      "CSS"
     ],
     "topics": [
       "paywall-blocker",
@@ -55481,7 +55529,7 @@
       "python",
       "python3"
     ],
-    "total_stars": 6486
+    "total_stars": 6507
   },
   {
     "username": "wasi0013",

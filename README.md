@@ -466,6 +466,7 @@
 - [Crosshairs532](https://github.com/Crosshairs532/Crosshairs532) - Stars 0 / Forks 0.
 - [cryptic-cyder](https://github.com/cryptic-cyder/cryptic-cyder) - Stars 0 / Forks 0.
 - [cseshahriar](https://github.com/cseshahriar/cseshahriar) - Stars 0 / Forks 1.
+- [csesumonpro](https://github.com/csesumonpro/csesumonpro) - Stars 0 / Forks 0.
 - [cyantarek](https://github.com/cyantarek/cyantarek.github.io) - Stars 1 / Forks 1.
 - [Cyb3rSoldier](https://github.com/Cyb3rSoldier/Cyb3rSoldier) - Stars 2 / Forks 0.
 - [cyberteach360](https://github.com/cyberteach360/cyberteach360) - Stars 13 / Forks 6.
@@ -780,7 +781,7 @@
 - [hrithikD9](https://github.com/hrithikD9/hrithikD9) - Stars 0 / Forks 0.
 - [hrittwik](https://github.com/hrittwik/hrittwik) - Stars 0 / Forks 0.
 - [Hrkjawad](https://github.com/Hrkjawad/Hrkjawad) - Stars 0 / Forks 0.
-- [htr-tech](https://github.com/htr-tech/htr-tech) - Stars 216 / Forks 32.
+- [htr-tech](https://github.com/htr-tech/htr-tech) - Stars 217 / Forks 32.
 - [HumaionKobir1](https://github.com/HumaionKobir1/HumaionKobir1) - Stars 1 / Forks 0.
 - [humam-hossain](https://github.com/humam-hossain/humam-hossain) - Stars 0 / Forks 0.
 - [Humayra-Akter](https://github.com/Humayra-Akter/Humayra-Akter) - Stars 0 / Forks 0.
@@ -1488,6 +1489,7 @@
 - [naimur1046](https://github.com/naimur1046/naimur1046) - Stars 0 / Forks 0.
 - [naimurhasan](https://github.com/naimurhasan/naimurhasan) - Stars 1 / Forks 1.
 - [NaimurRahmanNishat](https://github.com/NaimurRahmanNishat/NaimurRahmanNishat) - Stars 0 / Forks 0.
+- [nainaiurk](https://github.com/nainaiurk/nainaiurk) - Stars 0 / Forks 0.
 - [NajibHossain49](https://github.com/NajibHossain49/NajibHossain49) - Stars 0 / Forks 0.
 - [najmul-islam](https://github.com/najmul-islam/najmul-islam) - Stars 0 / Forks 0.
 - [nakib1948](https://github.com/nakib1948/nakib1948) - Stars 0 / Forks 0.
@@ -1630,7 +1632,7 @@
 - [prantikuxui](https://github.com/prantikuxui/prantikuxui) - Stars 1 / Forks 0.
 - [pranto113015](https://github.com/pranto113015/pranto113015) - Stars 0 / Forks 0.
 - [prantokumar](https://github.com/prantokumar/prantokumar) - Stars 0 / Forks 0.
-- [prassamin](https://github.com/prassamin/prasfolio) - Stars 1 / Forks 0.
+- [prassamin](https://github.com/prassamin/prassamin) - Stars 0 / Forks 0.
 - [princerafid01](https://github.com/princerafid01/princerafid01) - Stars 1 / Forks 1.
 - [PriontoAbdullah](https://github.com/PriontoAbdullah/PriontoAbdullah) - Stars 3 / Forks 4.
 - [PritomPaul99](https://github.com/PritomPaul99/PritomPaul99) - Stars 0 / Forks 0.
@@ -1757,7 +1759,7 @@
 - [Rayied991](https://github.com/Rayied991/Rayied991) - Stars 0 / Forks 0.
 - [raykibul](https://github.com/raykibul/raykibul) - Stars 0 / Forks 0.
 - [razibc93465](https://github.com/razibc93465/razibc93465) - Stars 1 / Forks 0.
-- [razikuljoni](https://github.com/razikuljoni/razikuljoni) - Stars 0 / Forks 0.
+- [razikuljoni](https://github.com/razikuljoni/razikuljoni) - Stars 1 / Forks 0.
 - [RazuAhmad](https://github.com/RazuAhmad/RazuAhmad) - Stars 0 / Forks 0.
 - [razuahmedjoy](https://github.com/razuahmedjoy/razuahmedjoy) - Stars 0 / Forks 0.
 - [Rb-wahid](https://github.com/Rb-wahid/Rb-wahid) - Stars 2 / Forks 0.
