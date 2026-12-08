@@ -1345,7 +1345,6 @@
 - [monjurulhaque64](https://github.com/monjurulhaque64/monjurulhaque64) - Stars 0 / Forks 0.
 - [monosshi](https://github.com/monosshi/monosshi) - Stars 0 / Forks 0.
 - [monowarcs](https://github.com/monowarcs/monowarcs) - Stars 1 / Forks 0.
-- [monwarqx1250](https://github.com/monwarqx1250/monwarqx1250) - Stars 0 / Forks 0.
 - [MonzurMorshed](https://github.com/MonzurMorshed/MonzurMorshed) - Stars 0 / Forks 0.
 - [moontasirabtahee](https://github.com/moontasirabtahee/moontasirabtahee) - Stars 0 / Forks 0.
 - [moonwarnishan](https://github.com/moonwarnishan/moonwarnishan) - Stars 2 / Forks 0.
