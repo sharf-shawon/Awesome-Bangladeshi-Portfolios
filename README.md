@@ -226,7 +226,7 @@
 - [antareephasan](https://github.com/antareephasan/antareephasan) - Stars 0 / Forks 0.
 - [antik1801](https://github.com/antik1801/antik1801) - Stars 0 / Forks 0.
 - [Antor4q](https://github.com/Antor4q/Antor4q) - Stars 0 / Forks 0.
-- [AntsyLich](https://github.com/AntsyLich/AntsyLich) - Stars 4 / Forks 0.
+- [AntsyLich](https://github.com/AntsyLich/AntsyLich) - Stars 5 / Forks 0.
 - [ANU-X](https://github.com/ANU-X/ANU-X) - Stars 0 / Forks 0.
 - [anup30](https://github.com/anup30/anup30) - Stars 0 / Forks 0.
 - [anupdebnath](https://github.com/anupdebnath/anupdebnath) - Stars 0 / Forks 0.
@@ -2494,7 +2494,7 @@
 - [walleeva2018](https://github.com/walleeva2018/walleeva2018) - Stars 0 / Forks 0.
 - [waqil52](https://github.com/waqil52/waqil52) - Stars 0 / Forks 0.
 - [WASHIMKHA](https://github.com/WASHIMKHA/WASHIMKHA) - Stars 0 / Forks 0.
-- [wasi-master](https://github.com/wasi-master/wasi-master) - Stars 7 / Forks 0.
+- [wasi-master](https://github.com/wasi-master/wasi-master) - Stars 8 / Forks 0.
 - [wasi0013](https://github.com/wasi0013/wasi0013) - Stars 0 / Forks 0.
 - [wassi10](https://github.com/wassi10/wassi10) - Stars 0 / Forks 0.
 - [webdevifti](https://github.com/webdevifti/webdevifti) - Stars 1 / Forks 0.
