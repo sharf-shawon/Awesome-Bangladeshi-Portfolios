@@ -550,7 +550,6 @@
 - [Emad-ahmed](https://github.com/Emad-ahmed/Emad-ahmed) - Stars 0 / Forks 0.
 - [EmadAA](https://github.com/EmadAA/EmadAA) - Stars 0 / Forks 0.
 - [emaduddin23](https://github.com/emaduddin23/emaduddin23) - Stars 0 / Forks 0.
-- [Emam-Bokhari](https://github.com/Emam-Bokhari/Emam-Bokhari) - Stars 0 / Forks 0.
 - [EmamSaimon592](https://github.com/EmamSaimon592/EmamSaimon592) - Stars 2 / Forks 0.
 - [emdidar](https://github.com/emdidar/emdidar) - Stars 0 / Forks 0.
 - [emetdas](https://github.com/emetdas/emetdas) - Stars 3 / Forks 1.
@@ -781,7 +780,7 @@
 - [hrithikD9](https://github.com/hrithikD9/hrithikD9) - Stars 0 / Forks 0.
 - [hrittwik](https://github.com/hrittwik/hrittwik) - Stars 0 / Forks 0.
 - [Hrkjawad](https://github.com/Hrkjawad/Hrkjawad) - Stars 0 / Forks 0.
-- [htr-tech](https://github.com/htr-tech/htr-tech) - Stars 217 / Forks 32.
+- [htr-tech](https://github.com/htr-tech/htr-tech) - Stars 218 / Forks 32.
 - [HumaionKobir1](https://github.com/HumaionKobir1/HumaionKobir1) - Stars 1 / Forks 0.
 - [humam-hossain](https://github.com/humam-hossain/humam-hossain) - Stars 0 / Forks 0.
 - [Humayra-Akter](https://github.com/Humayra-Akter/Humayra-Akter) - Stars 0 / Forks 0.
@@ -977,7 +976,7 @@
 - [KamruzzamanAsif](https://github.com/KamruzzamanAsif/KamruzzamanAsif) - Stars 0 / Forks 0.
 - [kaneki666](https://github.com/kaneki666/kaneki666) - Stars 0 / Forks 0.
 - [Karnis052](https://github.com/Karnis052/Karnis052) - Stars 0 / Forks 0.
-- [KasRoudra](https://github.com/KasRoudra/KasRoudra) - Stars 350 / Forks 22.
+- [KasRoudra](https://github.com/KasRoudra/KasRoudra) - Stars 351 / Forks 22.
 - [kausarpial](https://github.com/kausarpial/kausarpial) - Stars 0 / Forks 0.
 - [kausaruddinahmedofficial](https://github.com/kausaruddinahmedofficial/kausaruddinahmedofficial) - Stars 0 / Forks 0.
 - [kawchar85](https://github.com/kawchar85/kawchar85) - Stars 0 / Forks 0.
@@ -2278,7 +2277,7 @@
 - [sukanya1426](https://github.com/sukanya1426/sukanya1426) - Stars 1 / Forks 0.
 - [sulaimanbiswas](https://github.com/sulaimanbiswas/sulaimanbiswas) - Stars 15 / Forks 1.
 - [sumaiyaAfroza](https://github.com/sumaiyaAfroza/sumaiyaAfroza) - Stars 2 / Forks 0.
-- [sumanmalakar](https://github.com/sumanmalakar/sumanmalakar) - Stars 1 / Forks 3.
+- [sumanmalakar](https://github.com/sumanmalakar/sumanmalakar) - Stars 2 / Forks 3.
 - [Sumon-DevCoder](https://github.com/Sumon-DevCoder/Sumon-DevCoder) - Stars 0 / Forks 0.
 - [sumon766](https://github.com/sumon766/sumon766) - Stars 3 / Forks 0.
 - [sumonbarai](https://github.com/sumonbarai/sumonbarai) - Stars 0 / Forks 0.
