@@ -2547,7 +2547,7 @@
     "username": "Ahmed-Munna",
     "repoName": "Ahmed-Munna",
     "description": null,
-    "stars": 3,
+    "stars": 2,
     "forks": 0,
     "repoUrl": "https://github.com/Ahmed-Munna/Ahmed-Munna",
     "websiteUrl": null,
@@ -4913,11 +4913,11 @@
     "avatar": "https://avatars.githubusercontent.com/u/43861146?u=bfa88567002711a1fdb2154555d7a39ff8cbefb6&v=4",
     "profile_url": "https://github.com/AnwarHossainSR",
     "website_url": "https://www.anwar.pro.bd",
-    "top_language": "JavaScript",
+    "top_language": "PHP",
     "all_languages": [
-      "JavaScript",
-      "TypeScript",
       "PHP",
+      "TypeScript",
+      "JavaScript",
       "Blade"
     ],
     "topics": [
@@ -7266,12 +7266,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/2099592?u=84b17e52e499cb2b91edfcb4a835f1d07f2beb83&v=4",
     "profile_url": "https://github.com/Asif2BD",
     "website_url": "https://ar.bd",
-    "top_language": "JavaScript",
+    "top_language": "PHP",
     "all_languages": [
-      "JavaScript",
-      "Dockerfile",
       "PHP",
-      "Python"
+      "Python",
+      "Dockerfile",
+      "JavaScript"
     ],
     "topics": [],
     "total_stars": 426
@@ -8586,7 +8586,7 @@
     "username": "bdmotaleb",
     "repoName": "bdmotaleb",
     "description": null,
-    "stars": 4,
+    "stars": 3,
     "forks": 3,
     "repoUrl": "https://github.com/bdmotaleb/bdmotaleb",
     "websiteUrl": null,
@@ -10230,10 +10230,10 @@
     "avatar": "https://avatars.githubusercontent.com/u/13703461?u=865445bb19fad8624b3a542494d10b0abc8beaed&v=4",
     "profile_url": "https://github.com/cyantarek",
     "website_url": "cyantarek.me",
-    "top_language": "JavaScript",
+    "top_language": "Ruby",
     "all_languages": [
-      "JavaScript",
-      "Ruby"
+      "Ruby",
+      "JavaScript"
     ],
     "topics": [
       "python",
@@ -18576,7 +18576,7 @@
     "repoName": "imranhsayed",
     "description": "Bio",
     "stars": 15,
-    "forks": 3,
+    "forks": 2,
     "repoUrl": "https://github.com/imranhsayed/imranhsayed",
     "websiteUrl": null,
     "avatar": "https://avatars.githubusercontent.com/u/11497423?v=4",
@@ -19948,25 +19948,6 @@
     ],
     "topics": [],
     "total_stars": 2
-  },
-  {
-    "username": "jahidIqbalBiswas",
-    "repoName": "jahidIqbalBiswas",
-    "description": null,
-    "stars": 0,
-    "forks": 0,
-    "repoUrl": "https://github.com/jahidIqbalBiswas/jahidIqbalBiswas",
-    "websiteUrl": null,
-    "avatar": "https://avatars.githubusercontent.com/u/67609287?u=eaf3bdaeed1de55a31b70194e8ebc38fb05ea91a&v=4",
-    "profile_url": "https://github.com/jahidIqbalBiswas",
-    "website_url": "facebook.com/biswas.fb",
-    "top_language": "CSS",
-    "all_languages": [
-      "CSS",
-      "HTML"
-    ],
-    "topics": [],
-    "total_stars": 32
   },
   {
     "username": "jahidneub",
@@ -21610,7 +21591,7 @@
     "username": "KasRoudra",
     "repoName": "KasRoudra",
     "description": "My awesome Readme.md",
-    "stars": 351,
+    "stars": 352,
     "forks": 22,
     "repoUrl": "https://github.com/KasRoudra/KasRoudra",
     "websiteUrl": null,
@@ -22238,14 +22219,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/35837768?u=d0a29570d5abc45725a0689aee17ce42238790ff&v=4",
     "profile_url": "https://github.com/KhanShaheb34",
     "website_url": "https://shakirul.com",
-    "top_language": "Shell",
+    "top_language": "MDX",
     "all_languages": [
+      "MDX",
       "Shell",
       "HTML",
       "Jupyter Notebook",
-      "MDX",
-      "C++",
-      "Python"
+      "Python",
+      "C++"
     ],
     "topics": [
       "bangla",
@@ -22634,10 +22615,10 @@
     "avatar": "https://avatars.githubusercontent.com/u/6187401?u=669d7e1bbad0545f73d0c1c4d28c7db0677ba79f&v=4",
     "profile_url": "https://github.com/kuasha420",
     "website_url": "kuasha.xyz",
-    "top_language": "Python",
+    "top_language": "TypeScript",
     "all_languages": [
-      "Python",
-      "TypeScript"
+      "TypeScript",
+      "Python"
     ],
     "topics": [],
     "total_stars": 104
@@ -22822,7 +22803,7 @@
     "username": "learnwithsumit",
     "repoName": "learnwithsumit",
     "description": "Official github profile repository of Learn with Sumit",
-    "stars": 118,
+    "stars": 117,
     "forks": 102,
     "repoUrl": "https://github.com/learnwithsumit/learnwithsumit",
     "websiteUrl": null,
@@ -24502,12 +24483,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/15651792?u=269fef1d7d06a72285b041c15fa1e5db13a595a5&v=4",
     "profile_url": "https://github.com/manjurulhoque",
     "website_url": "https://www.linkedin.com/in/manjurul-hoque-rumi/",
-    "top_language": "Python",
+    "top_language": "PHP",
     "all_languages": [
-      "Python",
-      "Go",
       "PHP",
-      "Jinja"
+      "Jinja",
+      "Go",
+      "Python"
     ],
     "topics": [
       "django",
@@ -24516,7 +24497,7 @@
       "django-job-portal",
       "hacktoberfest"
     ],
-    "total_stars": 1934
+    "total_stars": 1935
   },
   {
     "username": "mariaaktermukti",
@@ -28431,11 +28412,11 @@
     "avatar": "https://avatars.githubusercontent.com/u/1138769?u=130f45cac9cb21c6bb69738db217fb5de8b3a272&v=4",
     "profile_url": "https://github.com/milon",
     "website_url": "https://milon.im",
-    "top_language": "PHP",
+    "top_language": "C++",
     "all_languages": [
+      "C++",
       "PHP",
-      "JavaScript",
-      "C++"
+      "JavaScript"
     ],
     "topics": [
       "barcode-generator",
@@ -28443,7 +28424,7 @@
       "laravel",
       "php"
     ],
-    "total_stars": 1759
+    "total_stars": 1760
   },
   {
     "username": "milon19",
@@ -28839,12 +28820,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/23618865?u=379053eb6c46749dea55c3f3e56a0afebcd44b12&v=4",
     "profile_url": "https://github.com/MishukAdhikari",
     "website_url": "https://mishuk.me",
-    "top_language": "JavaScript",
+    "top_language": "PHP",
     "all_languages": [
-      "JavaScript",
-      "Shell",
       "PHP",
-      "Swift"
+      "Shell",
+      "Swift",
+      "JavaScript"
     ],
     "topics": [],
     "total_stars": 43
@@ -30320,10 +30301,10 @@
     "avatar": "https://avatars.githubusercontent.com/u/43857625?u=91e349d5590ea2b21cb3bceace36cc0e28b1488a&v=4",
     "profile_url": "https://github.com/mprince2k18",
     "website_url": "https://thecodestudio.xyz",
-    "top_language": "JavaScript",
+    "top_language": "PHP",
     "all_languages": [
-      "JavaScript",
       "PHP",
+      "JavaScript",
       "Blade"
     ],
     "topics": [
@@ -30779,18 +30760,18 @@
     "avatar": "https://avatars.githubusercontent.com/u/71003115?u=50c7860d094b1a79f664cb3635361f523ab21080&v=4",
     "profile_url": "https://github.com/mrx-arafat",
     "website_url": "https://www.arafatops.com",
-    "top_language": "JavaScript",
+    "top_language": "SCSS",
     "all_languages": [
-      "JavaScript",
       "SCSS",
-      "TypeScript",
-      "HTML",
-      "Python",
+      "JavaScript",
       "Shell",
+      "HTML",
+      "TypeScript",
+      "Python",
       "CSS"
     ],
     "topics": [],
-    "total_stars": 55
+    "total_stars": 56
   },
   {
     "username": "mrzahidxy",
@@ -45760,9 +45741,9 @@
     "top_language": "PHP",
     "all_languages": [
       "PHP",
-      "JavaScript",
       "Shell",
-      "TypeScript"
+      "TypeScript",
+      "JavaScript"
     ],
     "topics": [],
     "total_stars": 12
@@ -54551,6 +54532,29 @@
       "nodejs"
     ],
     "total_stars": 2
+  },
+  {
+    "username": "tondra93",
+    "repoName": "tondra93",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "repoUrl": "https://github.com/tondra93/tondra93",
+    "websiteUrl": null,
+    "avatar": "https://avatars.githubusercontent.com/u/48929406?u=232d2edf849be93a4297e639861272cc91b974a1&v=4",
+    "profile_url": "https://github.com/tondra93",
+    "website_url": "https://nahian93.netlify.app/",
+    "top_language": "TypeScript",
+    "all_languages": [
+      "TypeScript",
+      "Python",
+      "Go",
+      "HTML",
+      "JavaScript",
+      "C++"
+    ],
+    "topics": [],
+    "total_stars": 0
   },
   {
     "username": "TONMOY-DEY",

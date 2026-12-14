@@ -125,7 +125,7 @@
 - [AhmadJaber](https://github.com/AhmadJaber/AhmadJaber) - Stars 1 / Forks 0.
 - [ahmadmusa9805](https://github.com/ahmadmusa9805/ahmadmusa9805) - Stars 0 / Forks 0.
 - [ahmed-abir](https://github.com/ahmed-abir/ahmed-abir) - Stars 0 / Forks 0.
-- [Ahmed-Munna](https://github.com/Ahmed-Munna/Ahmed-Munna) - Stars 3 / Forks 0.
+- [Ahmed-Munna](https://github.com/Ahmed-Munna/Ahmed-Munna) - Stars 2 / Forks 0.
 - [ahmedfahim1](https://github.com/ahmedfahim1/ahmedfahim1) - Stars 0 / Forks 0.
 - [ahmedhossain29](https://github.com/ahmedhossain29/ahmedhossain29) - Stars 0 / Forks 0.
 - [ahmedprottoy](https://github.com/ahmedprottoy/ahmedprottoy) - Stars 0 / Forks 0.
@@ -396,7 +396,7 @@
 - [bddevfarid](https://github.com/bddevfarid/bddevfarid) - Stars 0 / Forks 0.
 - [bdeshi](https://github.com/bdeshi/bdeshi) - Stars 0 / Forks 0.
 - [bdkoder](https://github.com/bdkoder/bdkoder) - Stars 0 / Forks 0.
-- [bdmotaleb](https://github.com/bdmotaleb/bdmotaleb) - Stars 4 / Forks 3.
+- [bdmotaleb](https://github.com/bdmotaleb/bdmotaleb) - Stars 3 / Forks 3.
 - [bdsuman](https://github.com/bdsuman/bdsuman) - Stars 0 / Forks 0.
 - [bdsumon4u](https://github.com/bdsumon4u/bdsumon4u) - Stars 1 / Forks 0.
 - [benqmamun](https://github.com/benqmamun/benqmamun) - Stars 1 / Forks 0.
@@ -841,7 +841,7 @@
 - [Imran4424](https://github.com/Imran4424/Imran4424) - Stars 1 / Forks 0.
 - [ImranHossain5722](https://github.com/ImranHossain5722/imranHossain5722) - Stars 1 / Forks 0.
 - [imranhossainemi](https://github.com/imranhossainemi/imranhossainemi) - Stars 2 / Forks 0.
-- [imranhsayed](https://github.com/imranhsayed/imranhsayed) - Stars 15 / Forks 3.
+- [imranhsayed](https://github.com/imranhsayed/imranhsayed) - Stars 15 / Forks 2.
 - [ImRanKhan81m](https://github.com/ImRanKhan81m/ImRanKhan81m) - Stars 0 / Forks 0.
 - [Imrann-Khan](https://github.com/Imrann-Khan/Imrann-Khan) - Stars 0 / Forks 0.
 - [imranrana](https://github.com/imranrana/imranrana) - Stars 0 / Forks 0.
@@ -904,7 +904,6 @@
 - [jahid32](https://github.com/jahid32/jahid32) - Stars 0 / Forks 0.
 - [Jahid458](https://github.com/Jahid458/Jahid458) - Stars 0 / Forks 0.
 - [jahidhasan018](https://github.com/jahidhasan018/jahidhasan018) - Stars 0 / Forks 0.
-- [jahidIqbalBiswas](https://github.com/jahidIqbalBiswas/jahidIqbalBiswas) - Stars 0 / Forks 0.
 - [jahidneub](https://github.com/jahidneub/jahidneub) - Stars 1 / Forks 0.
 - [jahidrony037](https://github.com/jahidrony037/jahidrony037) - Stars 0 / Forks 0.
 - [jahidulislamzim](https://github.com/jahidulislamzim/jahidulislamzim) - Stars 0 / Forks 2.
@@ -976,7 +975,7 @@
 - [KamruzzamanAsif](https://github.com/KamruzzamanAsif/KamruzzamanAsif) - Stars 0 / Forks 0.
 - [kaneki666](https://github.com/kaneki666/kaneki666) - Stars 0 / Forks 0.
 - [Karnis052](https://github.com/Karnis052/Karnis052) - Stars 0 / Forks 0.
-- [KasRoudra](https://github.com/KasRoudra/KasRoudra) - Stars 351 / Forks 22.
+- [KasRoudra](https://github.com/KasRoudra/KasRoudra) - Stars 352 / Forks 22.
 - [kausarpial](https://github.com/kausarpial/kausarpial) - Stars 0 / Forks 0.
 - [kausaruddinahmedofficial](https://github.com/kausaruddinahmedofficial/kausaruddinahmedofficial) - Stars 0 / Forks 0.
 - [kawchar85](https://github.com/kawchar85/kawchar85) - Stars 0 / Forks 0.
@@ -1031,7 +1030,7 @@
 - [lahin31](https://github.com/lahin31/lahin31) - Stars 6 / Forks 2.
 - [LancerAbir](https://github.com/LancerAbir/LancerAbir) - Stars 0 / Forks 0.
 - [lavluda](https://github.com/lavluda/lavluda) - Stars 0 / Forks 1.
-- [learnwithsumit](https://github.com/learnwithsumit/learnwithsumit) - Stars 118 / Forks 102.
+- [learnwithsumit](https://github.com/learnwithsumit/learnwithsumit) - Stars 117 / Forks 102.
 - [lelinrashed](https://github.com/lelinrashed/lelinrashed) - Stars 0 / Forks 0.
 - [lemonkazi](https://github.com/lemonkazi/lemonkazi) - Stars 0 / Forks 0.
 - [lemonpatwari](https://github.com/lemonpatwari/lemonpatwari) - Stars 0 / Forks 2.
@@ -2453,6 +2452,7 @@
 - [toh1n](https://github.com/toh1n/toh1n) - Stars 0 / Forks 0.
 - [toha993](https://github.com/toha993/toha993) - Stars 0 / Forks 0.
 - [Tohidul0](https://github.com/Tohidul0/Tohidul0) - Stars 0 / Forks 0.
+- [tondra93](https://github.com/tondra93/tondra93) - Stars 0 / Forks 0.
 - [TONMOY-DEY](https://github.com/TONMOY-DEY/TONMOY-DEY) - Stars 0 / Forks 0.
 - [tonmoydeb404](https://github.com/tonmoydeb404/tonmoydeb404) - Stars 1 / Forks 0.
 - [tonoy3125](https://github.com/tonoy3125/tonoy3125) - Stars 0 / Forks 0.
