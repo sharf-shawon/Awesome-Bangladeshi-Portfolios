@@ -497,6 +497,7 @@
 - [developerarif55](https://github.com/developerarif55/developerarif55) - Stars 0 / Forks 0.
 - [developerFarukk](https://github.com/developerFarukk/developerFarukk) - Stars 0 / Forks 1.
 - [developerHub01](https://github.com/developerHub01/developerHub01) - Stars 0 / Forks 0.
+- [developerjillur](https://github.com/developerjillur/developerjillur) - Stars 0 / Forks 0.
 - [developermithu](https://github.com/developermithu/developermithu) - Stars 1 / Forks 1.
 - [developerMohib](https://github.com/developerMohib/developerMohib) - Stars 0 / Forks 0.
 - [developernaimul](https://github.com/developernaimul/developernaimul) - Stars 9 / Forks 3.
@@ -1035,7 +1036,7 @@
 - [lemonkazi](https://github.com/lemonkazi/lemonkazi) - Stars 0 / Forks 0.
 - [lemonpatwari](https://github.com/lemonpatwari/lemonpatwari) - Stars 0 / Forks 2.
 - [Likhon-baRoy](https://github.com/Likhon-baRoy/Likhon-baRoy) - Stars 1 / Forks 0.
-- [LitanMolla](https://github.com/LitanMolla/LitanMolla) - Stars 5 / Forks 1.
+- [LitanMolla](https://github.com/LitanMolla/LitanMolla) - Stars 5 / Forks 2.
 - [litonarefin](https://github.com/litonarefin/litonarefin) - Stars 0 / Forks 0.
 - [LogicalAnt](https://github.com/LogicalAnt/LogicalAnt) - Stars 0 / Forks 0.
 - [LordAmit](https://github.com/LordAmit/LordAmit) - Stars 0 / Forks 0.
@@ -1325,6 +1326,7 @@
 - [Mohosinin](https://github.com/Mohosinin/Mohosinin) - Stars 0 / Forks 0.
 - [MohosinMiah](https://github.com/MohosinMiah/MohosinMiah) - Stars 0 / Forks 0.
 - [MohseenMolla](https://github.com/MohseenMolla/MohseenMolla) - Stars 9 / Forks 1.
+- [mohsenali1555](https://github.com/mohsenali1555/mohsenali1555) - Stars 1 / Forks 0.
 - [mohsin105](https://github.com/mohsin105/mohsin105) - Stars 0 / Forks 0.
 - [mohsinur1998du](https://github.com/mohsinur1998du/mohsinur1998du) - Stars 0 / Forks 0.
 - [moinsoft](https://github.com/moinsoft/moinsoft) - Stars 0 / Forks 0.
@@ -2298,7 +2300,6 @@
 - [SyedHasibRahman](https://github.com/SyedHasibRahman/SyedHasibRahman) - Stars 1 / Forks 0.
 - [syedmahedi](https://github.com/syedmahedi/syedmahedi) - Stars 0 / Forks 0.
 - [syedsohanahmed](https://github.com/syedsohanahmed/syedsohanahmed) - Stars 0 / Forks 0.
-- [syedtayefali369](https://github.com/syedtayefali369/syedtayefali369) - Stars 1 / Forks 0.
 - [syfulsharif](https://github.com/syfulsharif/syfulsharif) - Stars 0 / Forks 0.
 - [syket-git](https://github.com/syket-git/syket-git) - Stars 0 / Forks 1.
 - [T4snimul](https://github.com/T4snimul/T4snimul) - Stars 0 / Forks 0.
