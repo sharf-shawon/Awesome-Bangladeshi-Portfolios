@@ -2459,15 +2459,15 @@
     "forks": 1,
     "repoUrl": "https://github.com/ahammadmejbah/ahammadmejbah",
     "websiteUrl": null,
-    "avatar": "https://avatars.githubusercontent.com/u/56669333?u=004ecfc53f5ff19882dc29cb65e8bafde70a598e&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/56669333?v=4",
     "profile_url": "https://github.com/ahammadmejbah",
     "website_url": "https://ahammadmejbah.com",
-    "top_language": "Jupyter Notebook",
+    "top_language": "Java",
     "all_languages": [
-      "Jupyter Notebook",
-      "Python",
       "Java",
-      "HTML"
+      "HTML",
+      "Python",
+      "Jupyter Notebook"
     ],
     "topics": [
       "data-science",
@@ -2476,7 +2476,7 @@
       "data-structures",
       "data-visualization"
     ],
-    "total_stars": 425
+    "total_stars": 432
   },
   {
     "username": "AhmadJaber",
@@ -7269,15 +7269,15 @@
     "avatar": "https://avatars.githubusercontent.com/u/2099592?u=84b17e52e499cb2b91edfcb4a835f1d07f2beb83&v=4",
     "profile_url": "https://github.com/Asif2BD",
     "website_url": "https://ar.bd",
-    "top_language": "PHP",
+    "top_language": "Python",
     "all_languages": [
-      "PHP",
       "Python",
-      "Dockerfile",
-      "JavaScript"
+      "PHP",
+      "JavaScript",
+      "Dockerfile"
     ],
     "topics": [],
-    "total_stars": 426
+    "total_stars": 427
   },
   {
     "username": "Asif950",
@@ -9302,13 +9302,13 @@
     "avatar": "https://avatars.githubusercontent.com/u/72651977?u=75d6c3e2817e7e7cd4fbd08874480c3f458343bc&v=4",
     "profile_url": "https://github.com/cbHasib",
     "website_url": "hasib.me",
-    "top_language": "Swift",
+    "top_language": "Dockerfile",
     "all_languages": [
-      "Swift",
+      "Dockerfile",
       "TypeScript",
       "HTML",
-      "Dockerfile",
-      "JavaScript"
+      "JavaScript",
+      "Swift"
     ],
     "topics": [],
     "total_stars": 13
@@ -9947,7 +9947,7 @@
       "css3",
       "html"
     ],
-    "total_stars": 12594
+    "total_stars": 12595
   },
   {
     "username": "CodewithShahriar",
@@ -17556,15 +17556,15 @@
     "avatar": "https://avatars.githubusercontent.com/u/63500913?u=d43e080e494c62ccba6e8aca5f50731716843b2d&v=4",
     "profile_url": "https://github.com/IAFahim",
     "website_url": null,
-    "top_language": "C++",
+    "top_language": "Java",
     "all_languages": [
-      "C++",
-      "JavaScript",
-      "C#",
-      "Kotlin",
+      "Java",
       "HTML",
+      "C++",
       "ShaderLab",
-      "Java"
+      "JavaScript",
+      "Kotlin",
+      "C#"
     ],
     "topics": [
       "cse332",
@@ -21613,7 +21613,7 @@
     "username": "KasRoudra",
     "repoName": "KasRoudra",
     "description": "My awesome Readme.md",
-    "stars": 353,
+    "stars": 354,
     "forks": 22,
     "repoUrl": "https://github.com/KasRoudra/KasRoudra",
     "websiteUrl": null,
@@ -22468,8 +22468,8 @@
     "top_language": "TypeScript",
     "all_languages": [
       "TypeScript",
-      "Shell",
-      "Go"
+      "Go",
+      "Shell"
     ],
     "topics": [
       "mcp",
@@ -22478,7 +22478,7 @@
       "ai-agent",
       "claude"
     ],
-    "total_stars": 5640
+    "total_stars": 5737
   },
   {
     "username": "kobirul5",
@@ -22841,7 +22841,7 @@
       "JavaScript"
     ],
     "topics": [],
-    "total_stars": 1929
+    "total_stars": 1920
   },
   {
     "username": "lelinrashed",
@@ -32250,7 +32250,7 @@
       "developer-tools",
       "documentation"
     ],
-    "total_stars": 1219
+    "total_stars": 1225
   },
   {
     "username": "NadmanKhan",
@@ -33797,12 +33797,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/87106526?u=24617f583626cdb621f7a59f357986c2205e90d7&v=4",
     "profile_url": "https://github.com/NazmusSayad",
     "website_url": "nazmussayad.com",
-    "top_language": "JavaScript",
+    "top_language": "Python",
     "all_languages": [
-      "JavaScript",
+      "Python",
       "TypeScript",
       "Go",
-      "Python"
+      "JavaScript"
     ],
     "topics": [
       "configuration",
