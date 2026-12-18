@@ -1387,7 +1387,6 @@
 - [mrmarufpro](https://github.com/mrmarufpro/mrmarufpro) - Stars 0 / Forks 3.
 - [mrmezan06](https://github.com/mrmezan06/mrmezan06) - Stars 5 / Forks 2.
 - [mrmusa24](https://github.com/mrmusa24/mrmusa24) - Stars 1 / Forks 0.
-- [mrnadir](https://github.com/mrnadir/ohnadir) - Stars 0 / Forks 0.
 - [mrpmohiburrahman](https://github.com/mrpmohiburrahman/mrpmohiburrahman) - Stars 0 / Forks 0.
 - [mrseeker53](https://github.com/mrseeker53/mrseeker53) - Stars 0 / Forks 0.
 - [mrx-arafat](https://github.com/mrx-arafat/mrx-arafat) - Stars 1 / Forks 0.
@@ -2494,7 +2493,7 @@
 - [walleeva2018](https://github.com/walleeva2018/walleeva2018) - Stars 0 / Forks 0.
 - [waqil52](https://github.com/waqil52/waqil52) - Stars 0 / Forks 0.
 - [WASHIMKHA](https://github.com/WASHIMKHA/WASHIMKHA) - Stars 0 / Forks 0.
-- [wasi-master](https://github.com/wasi-master/wasi-master) - Stars 8 / Forks 0.
+- [wasi-master](https://github.com/wasi-master/wasi-master) - Stars 9 / Forks 0.
 - [wasi0013](https://github.com/wasi0013/wasi0013) - Stars 0 / Forks 0.
 - [wassi10](https://github.com/wassi10/wassi10) - Stars 0 / Forks 0.
 - [webdevifti](https://github.com/webdevifti/webdevifti) - Stars 1 / Forks 0.
