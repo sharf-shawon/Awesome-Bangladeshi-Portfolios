@@ -1587,7 +1587,7 @@
 - [obiPlabon](https://github.com/obiPlabon/obiPlabon) - Stars 1 / Forks 2.
 - [ofsazib](https://github.com/ofsazib/ofsazib) - Stars 1 / Forks 0.
 - [ohi20034](https://github.com/ohi20034/ohi20034) - Stars 0 / Forks 0.
-- [ohidurbappy](https://github.com/ohidurbappy/ohidurbappy) - Stars 2 / Forks 21.
+- [ohidurbappy](https://github.com/ohidurbappy/blog) - Stars 2 / Forks 21.
 - [oitik](https://github.com/oitik/oitik) - Stars 1 / Forks 0.
 - [oldpilluwu](https://github.com/oldpilluwu/oldpilluwu) - Stars 0 / Forks 0.
 - [omarfaruk-dev](https://github.com/omarfaruk-dev/omarfaruk-dev) - Stars 0 / Forks 1.
