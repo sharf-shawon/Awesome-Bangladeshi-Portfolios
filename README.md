@@ -954,7 +954,7 @@
 - [jubayer726](https://github.com/jubayer726/jubayer726) - Stars 0 / Forks 0.
 - [Jubayer934](https://github.com/Jubayer934/jubayer934) - Stars 0 / Forks 0.
 - [jubayerCodes](https://github.com/jubayerCodes/jubayerCodes) - Stars 0 / Forks 0.
-- [JubayerRiyad](https://github.com/JubayerRiyad/JubayerRiyad) - Stars 34 / Forks 12.
+- [JubayerRiyad](https://github.com/JubayerRiyad/JubayerRiyad) - Stars 34 / Forks 11.
 - [jubelAhmed](https://github.com/jubelAhmed/jubelAhmed) - Stars 0 / Forks 2.
 - [juhayeraiaz](https://github.com/juhayeraiaz/juhayeraiaz) - Stars 0 / Forks 0.
 - [Julfikar-Haidar](https://github.com/Julfikar-Haidar/Julfikar-Haidar) - Stars 1 / Forks 0.
@@ -1036,7 +1036,7 @@
 - [lemonkazi](https://github.com/lemonkazi/lemonkazi) - Stars 0 / Forks 0.
 - [lemonpatwari](https://github.com/lemonpatwari/lemonpatwari) - Stars 0 / Forks 2.
 - [Likhon-baRoy](https://github.com/Likhon-baRoy/Likhon-baRoy) - Stars 1 / Forks 0.
-- [LitanMolla](https://github.com/LitanMolla/LitanMolla) - Stars 5 / Forks 2.
+- [LitanMolla](https://github.com/LitanMolla/LitanMolla) - Stars 5 / Forks 1.
 - [litonarefin](https://github.com/litonarefin/litonarefin) - Stars 0 / Forks 0.
 - [LogicalAnt](https://github.com/LogicalAnt/LogicalAnt) - Stars 0 / Forks 0.
 - [LordAmit](https://github.com/LordAmit/LordAmit) - Stars 0 / Forks 0.
@@ -1794,7 +1794,7 @@
 - [risul3](https://github.com/risul3/risul3) - Stars 0 / Forks 0.
 - [risuvoo](https://github.com/risuvoo/risuvoo) - Stars 3 / Forks 1.
 - [ritishsingha999](https://github.com/ritishsingha999/ritishsingha999) - Stars 0 / Forks 0.
-- [RiyaadHossain](https://github.com/RiyaadHossain/RiyaadHossain) - Stars 0 / Forks 3.
+- [RiyaadHossain](https://github.com/RiyaadHossain/RiyaadHossain) - Stars 0 / Forks 2.
 - [riyaddecoder](https://github.com/riyaddecoder/riyaddecoder) - Stars 0 / Forks 0.
 - [riyadhossain565](https://github.com/riyadhossain565/riyadhossain565) - Stars 0 / Forks 0.
 - [riyadhuddin](https://github.com/riyadhuddin/riyadhuddin) - Stars 1 / Forks 0.
