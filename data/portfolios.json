@@ -7278,15 +7278,15 @@
     "avatar": "https://avatars.githubusercontent.com/u/2099592?u=84b17e52e499cb2b91edfcb4a835f1d07f2beb83&v=4",
     "profile_url": "https://github.com/Asif2BD",
     "website_url": "https://ar.bd",
-    "top_language": "Dockerfile",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Dockerfile",
-      "PHP",
       "JavaScript",
-      "Python"
+      "Dockerfile",
+      "Python",
+      "PHP"
     ],
     "topics": [],
-    "total_stars": 427
+    "total_stars": 424
   },
   {
     "username": "Asif950",
@@ -10115,10 +10115,10 @@
     "top_language": "PHP",
     "all_languages": [
       "PHP",
-      "TypeScript",
+      "Dart",
       "JavaScript",
-      "Blade",
-      "Dart"
+      "TypeScript",
+      "Blade"
     ],
     "topics": [
       "bkash",
@@ -10899,15 +10899,15 @@
     "avatar": "https://avatars.githubusercontent.com/u/22579419?u=938d1f9c42a21f8351999b6ee3c87c12bdb20716&v=4",
     "profile_url": "https://github.com/developerjillur",
     "website_url": "https://nexalance.com",
-    "top_language": "PHP",
+    "top_language": "JavaScript",
     "all_languages": [
-      "PHP",
-      "HTML",
       "JavaScript",
-      "Python"
+      "Python",
+      "PHP",
+      "HTML"
     ],
     "topics": [],
-    "total_stars": 18
+    "total_stars": 19
   },
   {
     "username": "developermithu",
@@ -28877,11 +28877,11 @@
     "avatar": "https://avatars.githubusercontent.com/u/23618865?u=0488a035e8b3918e82b940f29a35bd1356b570cd&v=4",
     "profile_url": "https://github.com/MishukAdhikari",
     "website_url": "https://mishuk.me",
-    "top_language": "Swift",
+    "top_language": "JavaScript",
     "all_languages": [
+      "JavaScript",
       "Swift",
       "Shell",
-      "JavaScript",
       "PHP"
     ],
     "topics": [],
@@ -30820,12 +30820,12 @@
     "top_language": "HTML",
     "all_languages": [
       "HTML",
-      "TypeScript",
-      "Python",
-      "Shell",
       "CSS",
+      "JavaScript",
+      "Shell",
       "SCSS",
-      "JavaScript"
+      "Python",
+      "TypeScript"
     ],
     "topics": [],
     "total_stars": 57
@@ -32510,12 +32510,12 @@
     "avatar": "https://avatars.githubusercontent.com/u/210251627?u=3e1cc8a38d5765a05ab800811a76176791b7b67b&v=4",
     "profile_url": "https://github.com/nafiul-afk",
     "website_url": "https://zorosenpai.vercel.app/",
-    "top_language": "Ruby",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Ruby",
       "JavaScript",
-      "HTML",
-      "Python"
+      "Ruby",
+      "Python",
+      "HTML"
     ],
     "topics": [
       "awesome",
@@ -35385,7 +35385,7 @@
     "username": "omarfaruk-k",
     "repoName": "omarfaruk-k",
     "description": null,
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "repoUrl": "https://github.com/omarfaruk-k/omarfaruk-k",
     "websiteUrl": null,
@@ -35619,10 +35619,10 @@
     "avatar": "https://avatars.githubusercontent.com/u/7108425?u=8e0e0a0b46c4a14cf804b20601e7ea5ae3b7b48a&v=4",
     "profile_url": "https://github.com/orvi2014",
     "website_url": "https://www.robatdasorvi.com",
-    "top_language": "Ruby",
+    "top_language": "JavaScript",
     "all_languages": [
-      "Ruby",
       "JavaScript",
+      "Ruby",
       "Python"
     ],
     "topics": [
@@ -41223,13 +41223,13 @@
     "avatar": "https://avatars.githubusercontent.com/u/5650785?u=4968d36e099f4e2fdcde75481e87dedbb37ed9b1&v=4",
     "profile_url": "https://github.com/s4kibs4mi",
     "website_url": "https://sakib.ninja",
-    "top_language": "Java",
+    "top_language": "Erlang",
     "all_languages": [
-      "Java",
       "Erlang",
-      "Go",
       "Kotlin",
-      "SCSS"
+      "Java",
+      "SCSS",
+      "Go"
     ],
     "topics": [
       "java",

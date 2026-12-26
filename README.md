@@ -1591,7 +1591,7 @@
 - [oitik](https://github.com/oitik/oitik) - Stars 1 / Forks 0.
 - [oldpilluwu](https://github.com/oldpilluwu/oldpilluwu) - Stars 0 / Forks 0.
 - [omarfaruk-dev](https://github.com/omarfaruk-dev/omarfaruk-dev) - Stars 0 / Forks 1.
-- [omarfaruk-k](https://github.com/omarfaruk-k/omarfaruk-k) - Stars 0 / Forks 0.
+- [omarfaruk-k](https://github.com/omarfaruk-k/omarfaruk-k) - Stars 1 / Forks 0.
 - [omarfarukbadhon](https://github.com/omarfarukbadhon/omarfarukbadhon) - Stars 0 / Forks 0.
 - [omarhimu](https://github.com/omarhimu/omarhimu) - Stars 0 / Forks 0.
 - [Omer4ruq](https://github.com/Omer4ruq/Omer4ruq) - Stars 2 / Forks 0.
