@@ -1522,7 +1522,7 @@
 - [nazmulnahid-git](https://github.com/nazmulnahid-git/nazmulnahid-git) - Stars 1 / Forks 0.
 - [nazmulwanted](https://github.com/nazmulwanted/nazmulwanted) - Stars 0 / Forks 0.
 - [nazmulweb](https://github.com/nazmulweb/nazmulweb) - Stars 1 / Forks 0.
-- [NazmusSayad](https://github.com/NazmusSayad/NazmusSayad) - Stars 38 / Forks 13.
+- [NazmusSayad](https://github.com/NazmusSayad/NazmusSayad) - Stars 39 / Forks 13.
 - [Nazrulislam45](https://github.com/Nazrulislam45/Nazrulislam45) - Stars 0 / Forks 0.
 - [NazShakib](https://github.com/NazShakib/NazShakib) - Stars 0 / Forks 0.
 - [nbakh16](https://github.com/nbakh16/nbakh16) - Stars 1 / Forks 1.
@@ -2233,7 +2233,7 @@
 - [sohidulIslam353](https://github.com/sohidulIslam353/sohidulIslam353) - Stars 0 / Forks 0.
 - [sohorabsajib](https://github.com/sohorabsajib/sohorabsajib) - Stars 0 / Forks 0.
 - [sojib-Ahmed](https://github.com/sojib-Ahmed/Sojib-Ahmed) - Stars 1 / Forks 0.
-- [Sojib-Mia](https://github.com/Sojib-Mia/Sojib-Mia) - Stars 0 / Forks 0.
+- [Sojib-Mia](https://github.com/Sojib-Mia/Sojib-Mia) - Stars 1 / Forks 0.
 - [sojib-mondol](https://github.com/sojib-mondol/sojib-mondol) - Stars 0 / Forks 0.
 - [sojibSadh](https://github.com/sojibSadh/sojibSadh) - Stars 8 / Forks 1.
 - [sojibulislamrana](https://github.com/sojibulislamrana/sojibulislamrana) - Stars 0 / Forks 0.
@@ -2462,7 +2462,7 @@
 - [towfiq-ul](https://github.com/towfiq-ul/towfiq-ul) - Stars 0 / Forks 1.
 - [TOWHID16](https://github.com/TOWHID16/TOWHID16) - Stars 0 / Forks 0.
 - [towkir](https://github.com/towkir/towkir) - Stars 0 / Forks 0.
-- [TriptoAfsin](https://github.com/TriptoAfsin/TriptoAfsin) - Stars 0 / Forks 1.
+- [TriptoAfsin](https://github.com/TriptoAfsin/TriptoAfsin) - Stars 2 / Forks 1.
 - [Tufahel](https://github.com/Tufahel/Tufahel) - Stars 5 / Forks 0.
 - [TufayelLUS](https://github.com/TufayelLUS/TufayelLUS) - Stars 1 / Forks 0.
 - [tufikhasan](https://github.com/tufikhasan/tufikhasan) - Stars 1 / Forks 0.
