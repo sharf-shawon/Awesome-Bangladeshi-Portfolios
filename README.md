@@ -1982,7 +1982,6 @@
 - [samiulislamsharan](https://github.com/samiulislamsharan/samiulislamsharan) - Stars 0 / Forks 0.
 - [samiulshakil](https://github.com/samiulshakil/samiulshakil) - Stars 0 / Forks 0.
 - [SamiulSourav](https://github.com/SamiulSourav/SamiulSourav) - Stars 0 / Forks 0.
-- [samiunblack](https://github.com/samiunblack/samiunblack) - Stars 0 / Forks 0.
 - [samrat9x](https://github.com/samrat9x/samrat9x) - Stars 0 / Forks 1.
 - [samratpro](https://github.com/samratpro/samratpro) - Stars 0 / Forks 1.
 - [samuxoa](https://github.com/samuxoa/samuxoa) - Stars 0 / Forks 0.
@@ -2068,7 +2067,7 @@
 - [ShahriarAlvi](https://github.com/ShahriarAlvi/ShahriarAlvi) - Stars 0 / Forks 0.
 - [shahriarAS](https://github.com/shahriarAS/shahriarAS) - Stars 1 / Forks 0.
 - [Shahriarkawsik](https://github.com/Shahriarkawsik/Shahriarkawsik) - Stars 0 / Forks 0.
-- [shahriarshafin](https://github.com/shahriarshafin/shahriarshafin) - Stars 62 / Forks 77.
+- [shahriarshafin](https://github.com/shahriarshafin/shahriarshafin) - Stars 63 / Forks 77.
 - [ShahSayem](https://github.com/ShahSayem/ShahSayem) - Stars 0 / Forks 0.
 - [ShaifArfan](https://github.com/ShaifArfan/ShaifArfan) - Stars 6 / Forks 0.
 - [Shaikh-Mahmud](https://github.com/Shaikh-Mahmud/Shaikh-Mahmud) - Stars 1 / Forks 0.
