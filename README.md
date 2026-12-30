@@ -305,7 +305,7 @@
 - [ashabuddin](https://github.com/ashabuddin/ashabuddin) - Stars 0 / Forks 0.
 - [AshFahim](https://github.com/AshFahim/AshFahim) - Stars 1 / Forks 0.
 - [ashfaqshuvo007](https://github.com/ashfaqshuvo007/ashfaqshuvo007) - Stars 0 / Forks 0.
-- [Ashfinn](https://github.com/Ashfinn/Ashfinn) - Stars 9 / Forks 0.
+- [Ashfinn](https://github.com/Ashfinn/Ashfinn) - Stars 8 / Forks 0.
 - [ashik4715](https://github.com/ashik4715/ashik4715) - Stars 1 / Forks 0.
 - [ashikbhuyan17](https://github.com/ashikbhuyan17/ashikbhuyan17) - Stars 2 / Forks 0.
 - [ashikmhs](https://github.com/ashikmhs/ashikmhs) - Stars 0 / Forks 0.
@@ -2284,7 +2284,7 @@
 - [Sumonsiu01](https://github.com/Sumonsiu01/Sumonsiu01) - Stars 0 / Forks 0.
 - [sumonsnote](https://github.com/sumonsnote/SumonsNote) - Stars 0 / Forks 0.
 - [sumonst21](https://github.com/sumonst21/sumonst21) - Stars 0 / Forks 1.
-- [Sumonta056](https://github.com/Sumonta056/sumonta056) - Stars 8 / Forks 7.
+- [Sumonta056](https://github.com/Sumonta056/sumonta056) - Stars 8 / Forks 6.
 - [sumuhridoy2002](https://github.com/sumuhridoy2002/sumuhridoy2002) - Stars 0 / Forks 0.
 - [sunitsen](https://github.com/sunitsen/sunitsen) - Stars 0 / Forks 0.
 - [Sunwarul](https://github.com/Sunwarul/sunwarul) - Stars 0 / Forks 0.
