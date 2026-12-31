@@ -750,6 +750,7 @@
 - [himel-sarker](https://github.com/himel-sarker/Himel-Sarker) - Stars 0 / Forks 0.
 - [Himel47](https://github.com/Himel47/Himel47) - Stars 0 / Forks 0.
 - [HIMELha](https://github.com/HIMELha/himelha) - Stars 3 / Forks 0.
+- [himelshipu](https://github.com/himelshipu/himelshipu) - Stars 0 / Forks 0.
 - [hiroksarker](https://github.com/hiroksarker/HirokSarker) - Stars 1 / Forks 0.
 - [hizbul25](https://github.com/hizbul25/hizbul25) - Stars 0 / Forks 0.
 - [hjr265](https://github.com/hjr265/hjr265) - Stars 0 / Forks 0.
@@ -977,7 +978,7 @@
 - [KamruzzamanAsif](https://github.com/KamruzzamanAsif/KamruzzamanAsif) - Stars 0 / Forks 0.
 - [kaneki666](https://github.com/kaneki666/kaneki666) - Stars 0 / Forks 0.
 - [Karnis052](https://github.com/Karnis052/Karnis052) - Stars 0 / Forks 0.
-- [KasRoudra](https://github.com/KasRoudra/KasRoudra) - Stars 353 / Forks 22.
+- [KasRoudra](https://github.com/KasRoudra/KasRoudra) - Stars 352 / Forks 22.
 - [kausarpial](https://github.com/kausarpial/kausarpial) - Stars 0 / Forks 0.
 - [kausaruddinahmedofficial](https://github.com/kausaruddinahmedofficial/kausaruddinahmedofficial) - Stars 0 / Forks 0.
 - [kawchar85](https://github.com/kawchar85/kawchar85) - Stars 0 / Forks 0.
@@ -1537,7 +1538,7 @@
 - [nhmunna](https://github.com/nhmunna/nhmunna) - Stars 0 / Forks 0.
 - [Nhrepon](https://github.com/Nhrepon/NHRepon) - Stars 0 / Forks 0.
 - [nhrrob](https://github.com/nhrrob/nhrrob) - Stars 3 / Forks 1.
-- [NHTanvir](https://github.com/NHTanvir/nhtanvir) - Stars 0 / Forks 0.
+- [NHTanvir](https://github.com/NHTanvir/nhtanvir) - Stars 1 / Forks 0.
 - [Nibir97](https://github.com/Nibir97/Nibir97) - Stars 0 / Forks 0.
 - [nickgermaine](https://github.com/nickgermaine/nickgermaine) - Stars 0 / Forks 0.
 - [NieamulKabir](https://github.com/NieamulKabir/nieamulkabir) - Stars 1 / Forks 0.
