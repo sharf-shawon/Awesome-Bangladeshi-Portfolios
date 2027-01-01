@@ -783,7 +783,7 @@
 - [hrithikD9](https://github.com/hrithikD9/hrithikD9) - Stars 0 / Forks 0.
 - [hrittwik](https://github.com/hrittwik/hrittwik) - Stars 0 / Forks 0.
 - [Hrkjawad](https://github.com/Hrkjawad/Hrkjawad) - Stars 0 / Forks 0.
-- [htr-tech](https://github.com/htr-tech/htr-tech) - Stars 217 / Forks 32.
+- [htr-tech](https://github.com/htr-tech/htr-tech) - Stars 218 / Forks 32.
 - [HumaionKobir1](https://github.com/HumaionKobir1/HumaionKobir1) - Stars 1 / Forks 0.
 - [humam-hossain](https://github.com/humam-hossain/humam-hossain) - Stars 0 / Forks 0.
 - [Humayra-Akter](https://github.com/Humayra-Akter/Humayra-Akter) - Stars 0 / Forks 0.
@@ -1740,7 +1740,7 @@
 - [raptordnj](https://github.com/raptordnj/raptordnj) - Stars 0 / Forks 0.
 - [RARimonAhmed](https://github.com/RARimonAhmed/RARimonAhmed) - Stars 0 / Forks 0.
 - [Rasel-Mahmud-61](https://github.com/Rasel-Mahmud-61/Rasel-Mahmud-61) - Stars 0 / Forks 0.
-- [raselcse33](https://github.com/raselcse33/raselcse33) - Stars 1 / Forks 0.
+- [raselcse33](https://github.com/raselcse33/raselcse33) - Stars 5 / Forks 0.
 - [RaselKazi](https://github.com/RaselKazi/RaselKazi) - Stars 0 / Forks 1.
 - [Rashed360](https://github.com/Rashed360/rashed360) - Stars 0 / Forks 0.
 - [rashedabir](https://github.com/rashedabir/rashedabir) - Stars 0 / Forks 1.
@@ -2411,7 +2411,7 @@
 - [tasnimAlam](https://github.com/tasnimAlam/tasnimAlam) - Stars 0 / Forks 0.
 - [tasnimayan](https://github.com/tasnimayan/tasnimayan) - Stars 0 / Forks 0.
 - [TasnuvaOshin](https://github.com/TasnuvaOshin/TasnuvaOshin) - Stars 6 / Forks 0.
-- [tasnuvatina](https://github.com/tasnuvatina/tasnuvatina) - Stars 1 / Forks 3.
+- [tasnuvatina](https://github.com/tasnuvatina/tasnuvatina) - Stars 1 / Forks 2.
 - [Tasriad](https://github.com/Tasriad/Tasriad) - Stars 0 / Forks 0.
 - [taufiqurSabbir](https://github.com/taufiqurSabbir/taufiqurSabbir) - Stars 1 / Forks 1.
 - [tausif-fardin](https://github.com/tausif-fardin/tausif-fardin) - Stars 0 / Forks 0.
