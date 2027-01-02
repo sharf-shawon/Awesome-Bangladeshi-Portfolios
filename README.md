@@ -433,7 +433,7 @@
 - [changeweb](https://github.com/changeweb/changeweb) - Stars 0 / Forks 0.
 - [charkafahim](https://github.com/charkafahim/charkafahim) - Stars 0 / Forks 0.
 - [chayandasgupta](https://github.com/chayandasgupta/chayandasgupta) - Stars 0 / Forks 0.
-- [chayanforyou](https://github.com/chayanforyou/chayanforyou) - Stars 1 / Forks 2.
+- [chayanforyou](https://github.com/chayanforyou/chayanforyou) - Stars 2 / Forks 2.
 - [chinmoy-mondal](https://github.com/chinmoy-mondal/chinmoy-mondal) - Stars 0 / Forks 0.
 - [chistyhimel](https://github.com/chistyhimel/chistyhimel) - Stars 0 / Forks 0.
 - [Chitra35006](https://github.com/Chitra35006/Chitra35006) - Stars 0 / Forks 0.
@@ -1473,7 +1473,6 @@
 - [NahidAhmed47](https://github.com/NahidAhmed47/NahidAhmed47) - Stars 1 / Forks 0.
 - [nahidh232](https://github.com/nahidh232/nahidh232) - Stars 1 / Forks 0.
 - [nahidhasan141400](https://github.com/nahidhasan141400/nahidhasan141400) - Stars 1 / Forks 0.
-- [nahidhashik](https://github.com/nahidhashik/nahidhashik) - Stars 0 / Forks 0.
 - [nahidhk](https://github.com/nahidhk/nahidhk) - Stars 17 / Forks 0.
 - [nahidrajbd](https://github.com/nahidrajbd/nahidrajbd) - Stars 0 / Forks 0.
 - [nahidthenh](https://github.com/nahidthenh/nahidthenh) - Stars 0 / Forks 0.
@@ -2538,6 +2537,7 @@
 - [Zahid67635](https://github.com/Zahid67635/Zahid67635) - Stars 0 / Forks 1.
 - [zahidhasan125](https://github.com/zahidhasan125/zahidhasan125) - Stars 0 / Forks 0.
 - [zahidhasan2](https://github.com/zahidhasan2/zahidhasan2) - Stars 0 / Forks 0.
+- [zahidurdiu](https://github.com/zahidurdiu/zahidurdiu) - Stars 0 / Forks 0.
 - [zahin-zawad](https://github.com/zahin-zawad/zahin-zawad) - Stars 0 / Forks 0.
 - [zakariabinsaifullah](https://github.com/zakariabinsaifullah/zakariabinsaifullah) - Stars 0 / Forks 0.
 - [Zannatul-Naim](https://github.com/Zannatul-Naim/Zannatul-Naim) - Stars 0 / Forks 0.
